@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(dir /S /B \"C:\\Users\\Acer\\Documents\\ProyectosJAVA\\Practicas\\login-service\")",
+      "Bash(if not exist \"C:\\Users\\Acer\\Documents\\ProyectosJAVA\\Practicas\\login-service\\resources\" mkdir \"C:\\Users\\Acer\\Documents\\ProyectosJAVA\\Practicas\\login-service\\resources\")",
+      "Bash(mkdir -p \"C:\\Users\\Acer\\Documents\\ProyectosJAVA\\Practicas\\login-service\\resources\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
